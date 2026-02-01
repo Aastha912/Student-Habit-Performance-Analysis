@@ -1,4 +1,4 @@
-# Student Habit Performance Analysis 📊🎓
+# Student Habit Performance Analysis 
 
 ## Overview
 This project analyzes how different student habits and lifestyle factors influence academic performance.  
